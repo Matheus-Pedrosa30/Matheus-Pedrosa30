@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+I'm Matheus, an applied & computational mathematics student based in Brazil
+I can do some coding
+
 <!--
 **Matheus-Pedrosa30/Matheus-Pedrosa30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
