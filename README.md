@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Matheus, an applied & computational mathematics student based in Brazil
+I'm Matheus, an applied & computational mathematics student based in Brazil <br>
 I can do some coding
 
 <!--
