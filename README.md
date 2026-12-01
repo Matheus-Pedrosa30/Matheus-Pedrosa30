@@ -1,19 +1,17 @@
-## Hi there 👋
+# Hi, I'm Matheus 👋
 
-I'm Matheus, an applied & computational mathematics student based in Brazil <br>
-I can do some coding
+Software engineer based in Brazil building backend systems, AI agents, and computer vision applications; studying Applied and Computational Mathematics at UNICAMP, with ~2 years of experience, C2 English proficiency, and availability for remote roles.
 
-<!--
-**Matheus-Pedrosa30/Matheus-Pedrosa30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I'm building
 
-Here are some ideas to get you started:
+- **[AgentCI](https://github.com/Matheus-Pedrosa30/agentci)** — AI agent for CI/CD repair, with signed webhooks, durable queuing, and Docker-isolated validation; end-to-end integration in progress.
+- **[c3-compiler](https://github.com/Matheus-Pedrosa30/c3-compiler)** — Compiles a TypeScript DSL into native Construct 3 Event Sheets, with automatic unique IDs and atomic file writes.
+- **DriveTime** (private) — Real-time computer vision for measuring drive-thru service times, backed by a multi-tenant cloud platform.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+
+TypeScript · Python · NestJS · FastAPI · React · PostgreSQL · Docker · PyTorch · OpenCV
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/matheus-pedrosa) · [m296121@dac.unicamp.br](mailto:m296121@dac.unicamp.br)
