@@ -14,4 +14,4 @@ TypeScript · Python · NestJS · FastAPI · React · PostgreSQL · Docker · Py
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/matheus-pedrosa) · [m296121@dac.unicamp.br](mailto:m296121@dac.unicamp.br)
+[LinkedIn](https://www.linkedin.com/in/matheus-crescencio-pedrosa-5169a443b/) · [m296121@dac.unicamp.br](mailto:m296121@dac.unicamp.br)
